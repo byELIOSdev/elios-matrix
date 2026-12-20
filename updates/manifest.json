@@ -1,6 +1,6 @@
 {
-    "version":  "3.4.99",
-    "downloadUrl":  "https://github.com/byELIOSdev/elios-matrix/releases/download/v3.4.99/ELIOS.MATRIX.3.4.99.zip",
-    "sha256":  "cfcb64127a19169f6a8a695cc80b7b97626c516187e69d43c65a06ebf86fe324",
-    "notes":  "ELIOS MATRIX 3.4.99"
+    "version":  "4.0.0",
+    "downloadUrl":  "https://github.com/byELIOSdev/elios-matrix/releases/download/v4.0.0/ELIOS.MATRIX.4.0.0.zip",
+    "sha256":  "5b90238dc1d95f60a40da29d80cbe3a521c3d3b2abd830a6bd4ddd8155ff2c06",
+    "notes":  "ELIOS MATRIX 4.0.0"
 }
